@@ -68,17 +68,23 @@ enum my_keymap_layers
 // 커스텀 키코드 정의
 enum my_keycodes
 {
-    GO_LEFT = QK_KB_0, // ctrl + left, left desktop, win ctrl <
-    GO_RGHT,           // ctrl + right, right desktop, win ctrl >
-    GO_UP,             // ctrl + up, mission control, win tab
-
-    WO_LEFT, // next word
-    WO_RGHT, // prev word
+    OS_VDL = QK_KB_0, // virtual desktop left
+    OS_VDR, // virtual desktop right
+    OS_OVV, // OS overview
+    OS_WDL, // word left
+    OS_WDR, // word right
     OS_LANG, // change language, ctrl + space at mac, right alt at window
-    OS_PSCR,
-
-    MC_LCMD, // work lcmd on mac, lctl on win
-    MC_LCTL, // work lctl on mac, lgui on win
+    OS_SRCH, // open system search
+    OS_PSCR, // capture full screen
+    OS_CPTR, // capture selected screen area
+    OS_PATH, // copy selected file/folder path
+    OS_EMOJ, // open emoji picker
+    OS_DEL,  // delete selected file/item
+    OS_REN,  // rename selected file/item
+    OS_LOCK, // lock current session
+    OS_APP,  // switch application
+    OS_CMD,  // work lcmd on mac, lctl on win
+    OS_CTL,  // work lctl on mac, lgui on win
 
     VS_BRCK, // visual studio put break point
     VC_FLDA, // visual studio code fold all
@@ -86,6 +92,14 @@ enum my_keycodes
     VC_FLDR, // visual studio code fold recursive
     VC_UFDR, // visual studio code unfold recursive
 };
+
+#define GO_LEFT OS_VDL
+#define GO_RGHT OS_VDR
+#define GO_UP OS_OVV
+#define WO_LEFT OS_WDL
+#define WO_RGHT OS_WDR
+#define MC_LCMD OS_CMD
+#define MC_LCTL OS_CTL
 
 // 핸들러 진입점: 처리했다면 false 반환(상위 처리 중단), 미처리면 true 반환
 bool process_my_custom_keycodes(uint16_t keycode, bool pressed, os_variant_t host);

@@ -1,4 +1,5 @@
 #include "my_keycode.h"
+#include "wait.h"
 
 static inline void press_and_release(uint16_t mod)
 {
@@ -20,6 +21,17 @@ static inline void press_mods_and_tap(uint16_t win_mod, uint16_t mac_mod, uint16
         tap_code(key);
         unregister_code(mac_mod);
     }
+}
+
+static void tap_with_mods(uint16_t mod1, uint16_t mod2, uint16_t mod3, uint16_t key)
+{
+    if (mod1 != KC_NO) { register_code(mod1); }
+    if (mod2 != KC_NO) { register_code(mod2); }
+    if (mod3 != KC_NO) { register_code(mod3); }
+    tap_code(key);
+    if (mod3 != KC_NO) { unregister_code(mod3); }
+    if (mod2 != KC_NO) { unregister_code(mod2); }
+    if (mod1 != KC_NO) { unregister_code(mod1); }
 }
 
 static inline void press_word_move(bool pressed, os_variant_t host, bool move_left)
@@ -56,29 +68,85 @@ static bool send_os_language_switch(bool pressed, os_variant_t host)
 {
     if (!pressed) return false;
     if (host == OS_WINDOWS) { tap_code(KC_RALT); }
-    else { press_mods_and_tap(KC_LCTL, KC_LCTL, KC_SPACE, host); }
+    else
+    {
+        register_code(KC_LCTL);
+        tap_code(KC_SPACE);
+        wait_ms(80);
+        unregister_code(KC_LCTL);
+    }
     return false;
 }
 
 static bool send_os_screenshot(bool pressed, os_variant_t host)
 {
     if (!pressed) return false;
-    if (host == OS_WINDOWS)
-    {
-        register_code(KC_LGUI);
-        register_code(KC_LSFT);
-        tap_code(KC_S);
-        unregister_code(KC_LGUI);
-        unregister_code(KC_LSFT);
-    }
-    else
-    {
-        register_code(KC_LGUI);
-        register_code(KC_LSFT);
-        tap_code(KC_4);
-        unregister_code(KC_LGUI);
-        unregister_code(KC_LSFT);
-    }
+    if (host == OS_WINDOWS) { tap_code(KC_PSCR); }
+    else { tap_with_mods(KC_LGUI, KC_LSFT, KC_NO, KC_3); }
+    return false;
+}
+
+static bool send_os_search(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_S); }
+    else { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_SPACE); }
+    return false;
+}
+
+static bool send_os_capture_area(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LGUI, KC_LSFT, KC_NO, KC_S); }
+    else { tap_with_mods(KC_LGUI, KC_LSFT, KC_NO, KC_4); }
+    return false;
+}
+
+static bool send_os_copy_path(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LCTL, KC_LSFT, KC_NO, KC_C); }
+    else { tap_with_mods(KC_LGUI, KC_LALT, KC_NO, KC_C); }
+    return false;
+}
+
+static bool send_os_emoji(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_DOT); }
+    else { tap_with_mods(KC_LCTL, KC_LGUI, KC_NO, KC_SPACE); }
+    return false;
+}
+
+static bool send_os_delete_item(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_code(KC_DEL); }
+    else { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_DEL); }
+    return false;
+}
+
+static bool send_os_rename_item(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_code(KC_F2); }
+    else { tap_code(KC_ENT); }
+    return false;
+}
+
+static bool send_os_lock_session(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_L); }
+    else { tap_with_mods(KC_LCTL, KC_LGUI, KC_NO, KC_Q); }
+    return false;
+}
+
+static bool send_os_app_switcher(bool pressed, os_variant_t host)
+{
+    if (!pressed) return false;
+    if (host == OS_WINDOWS) { tap_with_mods(KC_LALT, KC_NO, KC_NO, KC_TAB); }
+    else { tap_with_mods(KC_LGUI, KC_NO, KC_NO, KC_TAB); }
     return false;
 }
 
@@ -195,15 +263,23 @@ typedef struct {
 } key_handler_entry_t;
 
 static const key_handler_entry_t s_key_handlers[] = {
+    { OS_VDL,  send_desktop_switch_left },
+    { OS_VDR,  send_desktop_switch_right },
+    { OS_OVV,  send_desktop_overview },
+    { OS_WDL,  send_word_move_left },
+    { OS_WDR,  send_word_move_right },
     { OS_LANG, send_os_language_switch },
+    { OS_SRCH, send_os_search },
     { OS_PSCR, send_os_screenshot },
-    { WO_LEFT, send_word_move_left },
-    { WO_RGHT, send_word_move_right },
-    { MC_LCMD, send_mod_left_command_or_ctrl },
-    { MC_LCTL, send_mod_left_ctrl_or_gui },
-    { GO_LEFT, send_desktop_switch_left },
-    { GO_RGHT, send_desktop_switch_right },
-    { GO_UP,   send_desktop_overview },
+    { OS_CPTR, send_os_capture_area },
+    { OS_PATH, send_os_copy_path },
+    { OS_EMOJ, send_os_emoji },
+    { OS_DEL,  send_os_delete_item },
+    { OS_REN,  send_os_rename_item },
+    { OS_LOCK, send_os_lock_session },
+    { OS_APP,  send_os_app_switcher },
+    { OS_CMD,  send_mod_left_command_or_ctrl },
+    { OS_CTL,  send_mod_left_ctrl_or_gui },
     { VS_BRCK, send_visual_studio_toggle_breakpoint },
     { VC_FLDA, send_vscode_fold_all },
     { VC_UFDA, send_vscode_unfold_all },
