@@ -76,40 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "unconnected_items|143050000|25220001|F.Cu|4|297e320f-811c-4364-a024-44c65cc1c6ab|c497bfbf-50ed-4b96-a2e2-d131af87af57",
-          ""
-        ],
-        [
-          "unconnected_items|143620000|21892500|F.Cu|4|37885e7a-d4f5-49f4-92ca-fe063694d8a5|0f9a11db-61dd-4d49-8ba8-d7f23d23ba24",
-          ""
-        ],
-        [
-          "unconnected_items|147929000|41769000|F.Cu|4|4fb8409e-0b43-400b-9a8c-d5785fc23d77|ea11fc15-b058-4577-822f-63ecd3603b88",
-          ""
-        ],
-        [
-          "unconnected_items|150640000|43065788|F.Cu|4|df30b2e8-4ab4-4ea2-a536-69281cdf7ddb|24834445-8c2e-4497-b1f7-e65a40967a54",
-          ""
-        ],
-        [
-          "unconnected_items|166660000|23150000|F.Cu|4|1f480276-17ec-4e93-9a3f-c19313eda604|d8112ee2-01d2-4744-afd1-31733870edb9",
-          ""
-        ],
-        [
-          "unconnected_items|168720000|42870000|F.Cu|4|c4a45ab9-cfda-44f9-bc94-620254815d4f|56a53038-8bee-4b56-9cfe-b20e15468571",
-          ""
-        ],
-        [
-          "unconnected_items|170537500|21350000|F.Cu|4|e2e5a797-84b6-4015-ba2a-f7314f574d13|b64a1bb1-5ced-4570-8deb-383b2e41528f",
-          ""
-        ],
-        [
-          "unconnected_items|178349999|28282500|F.Cu|4|44dc6aef-8d9d-4622-b1e1-c79d16c60ab9|30ff1ea3-a1b1-45db-8b8f-ece45687559c",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
