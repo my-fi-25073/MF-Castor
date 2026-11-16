@@ -1,5 +1,7 @@
 #pragma once
 
+#define VIA_INSECURE
+
 // Handedness by Pin - PA15
 #define SPLIT_HAND_PIN A15
 #define DYNAMIC_KEYMAP_LAYER_COUNT 6
