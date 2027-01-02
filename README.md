@@ -1,19 +1,13 @@
-# MF-Castor
+# FS-Castor
 
-**Castor Split** has 42 keys. Each half has a 3 × 6 layout and three thumb keys.
+FS series PCBs are made for split layouts. Some come as two separate halves, others as one angled board.
 
-| Switch | KiCad files |
-| --- | --- |
-| Kailh Choc V1 / V2 | [Project](KiCadFiles/Choc/Castor.kicad_pro) · [Schematic](KiCadFiles/Choc/Castor.kicad_sch) · [PCB](KiCadFiles/Choc/Castor.kicad_pcb) |
-| Cherry MX ULP | [Project](KiCadFiles/ULP/Castor.kicad_pro) · [Schematic](KiCadFiles/ULP/Castor.kicad_sch) · [PCB](KiCadFiles/ULP/Castor.kicad_pcb) |
+| Model | Layout | PCB |
+| :--- | :--- | :---: |
+| [**FS-Castor-v1**](KiCadFiles/v1-ULP/README.md) | 42 keys · Cherry MX ULP | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/FS-Castor@4a2069e9c664a6b07b0980d5f18d315522b84b7b/images/FS-Castor-v1.png" alt="FS-Castor-v1 PCB, front view" width="300">](KiCadFiles/v1-ULP/README.md) |
+| [**FS-Castor-v2**](KiCadFiles/v2-Choc/README.md) | 42 keys · Kailh Choc V1 / V2 | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/FS-Castor@4a2069e9c664a6b07b0980d5f18d315522b84b7b/images/FS-Castor-v2.png" alt="FS-Castor-v2 PCB, front view" width="300">](KiCadFiles/v2-Choc/README.md) |
+| [**FS-Castor-v3**](KiCadFiles/v3-Choc/README.md) | 42 keys · Kailh Choc V1 / V2 | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/FS-Castor@4a2069e9c664a6b07b0980d5f18d315522b84b7b/images/FS-Castor-v3.png" alt="FS-Castor-v3 PCB, front view" width="300">](KiCadFiles/v3-Choc/README.md) |
 
-[QMK](FirmwareFiles/castor_kbd/readme.md) · [VIA](FirmwareFiles/castor_kbd/via.json)
-
-**USB-C** — J1 and J2 connect to the computer. J5 and J6 carry 3.3 V and serial data between halves. Never connect a computer or charger to J5 or J6.
-
-## Licenses
-
-- Original hardware designs by MYFI — [MIT](LICENSE)
-- QMK firmware — [GNU GPL and file notices](FirmwareFiles/LICENSE.md)
+[Original hardware designs by MYFI · MIT](LICENSE)　 [QMK firmware · GNU GPL and file notices](FirmwareFiles/LICENSE.md)
 
 Third-party materials retain their own licenses.
