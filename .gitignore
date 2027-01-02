@@ -37,7 +37,3 @@ production/
 *.map
 __pycache__/
 *.pyc
-
-# Extracted outlines and G3 working files
-/KiCadFiles/extract/
-/OtherFiles/Castor_G3/

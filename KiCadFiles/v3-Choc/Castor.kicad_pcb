@@ -7502,7 +7502,7 @@
 			(uuid "a808f020-bbb1-469b-ba89-8bc13354b83f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9683,17 +9683,7 @@
 			(uuid "549d72d2-cc25-4f5c-b62a-57decbc1dbef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "My-Fi Footprints:SW_choc_v1+v2_1u"
 		(layer "F.Cu")
@@ -14130,7 +14120,7 @@
 			(uuid "d9feaa6f-706c-4d76-b96b-3484293b8698")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15815,7 +15805,7 @@
 			(uuid "2a75b97f-5a7f-4b30-9090-7e41a12a5a93")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16654,17 +16644,7 @@
 			(uuid "ab3bd6fa-9464-499f-a441-76ecd8eb86a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "My-Fi Footprints:SW_choc_v1+v2_1u"
 		(layer "F.Cu")
@@ -17650,17 +17630,7 @@
 			(uuid "3f1977cc-2158-4760-9f17-3179e6e83c17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -18803,17 +18773,7 @@
 			(uuid "ae154d26-1b62-421e-ac7c-c61960f30418")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
@@ -19675,7 +19635,7 @@
 			(uuid "311d4222-ecf2-412c-8d25-13032f707c12")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)

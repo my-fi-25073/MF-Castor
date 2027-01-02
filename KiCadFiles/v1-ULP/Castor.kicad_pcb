@@ -504,7 +504,7 @@
 			(uuid "0a4c90c3-faad-4802-9f4a-d9ae00b8e40b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -813,7 +813,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -1122,7 +1122,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -1431,7 +1431,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -1740,7 +1740,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -2049,7 +2049,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -2358,7 +2358,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -2558,7 +2558,7 @@
 			(uuid "7f3b1ec2-6b5f-456d-b989-f4ba1640f29a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2758,7 +2758,7 @@
 			(uuid "1f1f15b2-d6ea-4863-9d1d-3b4bf5999b24")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2958,7 +2958,7 @@
 			(uuid "40562f71-6ca4-4897-9ee3-009f102786f1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3158,7 +3158,7 @@
 			(uuid "168657b3-81bf-4f4b-96d9-7b4e06f78394")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3467,7 +3467,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -3667,7 +3667,7 @@
 			(uuid "4d08df57-0542-443a-9a60-1b32659ed576")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3976,7 +3976,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -4353,7 +4353,7 @@
 			(uuid "b500b85c-1faf-4ae2-a987-67fa91de1927")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4566,7 +4566,7 @@
 			(uuid "952aa1a6-b51f-4a1d-97ff-c5460abf0ff8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4766,7 +4766,7 @@
 			(uuid "e18b3c23-c1f8-4f14-bbd8-a330173d4148")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5075,7 +5075,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -5384,7 +5384,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -5693,7 +5693,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -5893,7 +5893,7 @@
 			(uuid "5c03ea6c-370a-4d24-baf7-daeb70e9d770")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6093,7 +6093,7 @@
 			(uuid "ccba8294-b4d8-4a53-b2cb-905317c099cf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6402,7 +6402,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -6901,7 +6901,7 @@
 			(uuid "a808f020-bbb1-469b-ba89-8bc13354b83f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7210,7 +7210,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -7519,7 +7519,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -7719,7 +7719,7 @@
 			(uuid "a61611eb-b485-4ba2-9e70-5e7574178b2c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8028,7 +8028,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -8337,7 +8337,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -8764,17 +8764,7 @@
 			(uuid "549d72d2-cc25-4f5c-b62a-57decbc1dbef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "My-Fi Footprints:SW_MX_ULP_1u_Plate"
 		(layer "F.Cu")
@@ -9073,7 +9063,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -9273,7 +9263,7 @@
 			(uuid "a0a122b7-00c0-4941-9fdf-9bcd8f8e7115")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10190,7 +10180,7 @@
 			(uuid "524b330d-df62-4a89-bc5a-b8d56f246645")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10505,7 +10495,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -10814,7 +10804,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -11027,7 +11017,7 @@
 			(uuid "d2b6bc66-d6fb-4bce-871c-6fab0525ca21")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11336,7 +11326,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -11651,7 +11641,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -11960,7 +11950,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -12160,7 +12150,7 @@
 			(uuid "35688af5-da55-47fe-af81-7ed55e7b0627")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12659,7 +12649,7 @@
 			(uuid "d9feaa6f-706c-4d76-b96b-3484293b8698")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12968,7 +12958,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -13277,7 +13267,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -13586,7 +13576,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -14085,7 +14075,7 @@
 			(uuid "2a75b97f-5a7f-4b30-9090-7e41a12a5a93")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14394,7 +14384,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -14821,17 +14811,7 @@
 			(uuid "ab3bd6fa-9464-499f-a441-76ecd8eb86a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "My-Fi Footprints:SW_MX_ULP_1u_Plate"
 		(layer "F.Cu")
@@ -15130,7 +15110,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -15330,7 +15310,7 @@
 			(uuid "ed6b871d-a295-4f6c-8479-6f754f058a10")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15757,17 +15737,7 @@
 			(uuid "3f1977cc-2158-4760-9f17-3179e6e83c17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -15957,7 +15927,7 @@
 			(uuid "a97cfdab-ab2f-4345-b49b-1c2913561583")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16157,7 +16127,7 @@
 			(uuid "3755ae2c-3f06-43aa-b8af-d8a1341ccb04")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16472,7 +16442,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -16899,17 +16869,7 @@
 			(uuid "ae154d26-1b62-421e-ac7c-c61960f30418")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
@@ -17276,7 +17236,7 @@
 			(uuid "6fc17980-b62c-48bd-aa18-5914598adb5e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17775,7 +17735,7 @@
 			(uuid "311d4222-ecf2-412c-8d25-13032f707c12")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18084,7 +18044,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -19001,7 +18961,7 @@
 			(uuid "6d9797ce-2d90-4417-8a77-6d2c820d1522")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19310,7 +19270,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -19510,7 +19470,7 @@
 			(uuid "a0ddcc9f-cf7c-44ba-8a83-9bc9ae804ae7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19710,7 +19670,7 @@
 			(uuid "fca75cf8-d4a1-4855-806a-517e29478bbe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20019,7 +19979,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -20328,7 +20288,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -20528,7 +20488,7 @@
 			(uuid "ee5ee6d8-b5b3-4838-8f0d-b319bb8db49a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20875,7 +20835,7 @@
 			(uuid "fe90f035-b624-4cde-9810-27840e020356")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21190,7 +21150,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -21499,7 +21459,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -21808,7 +21768,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -22117,7 +22077,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -22426,7 +22386,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -22626,7 +22586,7 @@
 			(uuid "a13da054-a32a-4b4b-afd5-2b6559c7667e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22826,7 +22786,7 @@
 			(uuid "7f598813-f426-4a22-8ed3-c53bbdc0d5fc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23135,7 +23095,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -23335,7 +23295,7 @@
 			(uuid "2aa262cc-aa1d-4f6e-a08f-5b19a94de0c6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23535,7 +23495,7 @@
 			(uuid "5edb2d97-b531-4de6-a8c2-5186056f5a2c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23735,7 +23695,7 @@
 			(uuid "b2119dcf-fa9c-47e9-b3b5-2043a20684b9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24044,7 +24004,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -24353,7 +24313,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -24662,7 +24622,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -24862,7 +24822,7 @@
 			(uuid "a7597b8e-c59f-4c1b-a103-93aa5a317792")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25062,7 +25022,7 @@
 			(uuid "d243b086-6aea-4fcf-92dd-5a3a563f0973")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25371,7 +25331,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
